@@ -38,9 +38,9 @@ El IRFZ44N puede trabajar correctamente con esa excitación.
 
 Lista de componentes 
 
-2 × MIC4425YN (R G B).
+2 × MIC4425YN (R G B). o TC4427.
 
-3 × IRFZ44N.
+3 × IRFZ44N. o IRF740.
 
 3 × resistencias de compuerta de 10–22 Ω.
 
